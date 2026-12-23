@@ -2,4 +2,4 @@
 
 Privacy policies for apps by Valerii Raikovskyi.
 
-- [SmartDictionary — Privacy Policy](smartdict/)
+- [Jellywise — Privacy Policy](smartdict/)
