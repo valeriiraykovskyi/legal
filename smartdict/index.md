@@ -1,6 +1,6 @@
 # Jellywise — Privacy Policy
 
-**Effective date:** 23 December 2026
+**Effective date:** 25 December 2026
 
 Jellywise ("the app", called SmartDictionary before) is a personal dictionary for
 Android and iPhone. You select a word anywhere on your phone, send it to the app, and
@@ -111,8 +111,8 @@ never bought anything, because it has to know whether Pro is on. RevenueCat rece
 - the installation number;
 - your purchase history in this app: the plan, price, dates, renewals, cancellations and
   refunds;
-- technical details: your IP address, country, language, the phone's system version, the
-  app version and when the app was last opened.
+- technical details: your IP address, country, language, the phone model, the system
+  version, the app version and when the app was last opened.
 
 RevenueCat does not receive your words or sentences. It keeps this data until I delete it.
 For transfers from the EU it uses the EU Standard Contractual Clauses. See the

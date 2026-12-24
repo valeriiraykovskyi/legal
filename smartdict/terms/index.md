@@ -1,6 +1,6 @@
 # Jellywise — Terms of Use
 
-**Effective date:** 23 December 2026
+**Effective date:** 25 December 2026
 
 Jellywise ("the app") is a personal dictionary for Android and iPhone. You save words you
 meet while reading, get a translation and review them with flashcards. These terms are an
@@ -43,11 +43,13 @@ Pro then works until the end of the period you paid for. **Deleting the app does
 the subscription.**
 
 **Changing devices.** The app has no accounts, so Pro belongs to one installation at a time.
-On a new device with the same store account, tap "Restore purchases" and Pro moves there. A
-subscription bought in Google Play does not work on iPhone, and the other way round.
+On a new device with the same store account, tap "Restore purchases" and the Pro you bought
+moves there. A subscription bought in Google Play does not work on iPhone, and the other way round.
 
 **Promo codes.** A promo code gives Pro for the time shown when you activate it. It does not
-renew, costs nothing and cannot be exchanged for money.
+renew, costs nothing and cannot be exchanged for money. Pro from a code you enter in the app
+stays with that installation: if you reinstall the app or change phones, "Restore purchases"
+does not bring it back. It returns only if your phone restores the app's data from a backup.
 
 ## Fair use of Pro
 
